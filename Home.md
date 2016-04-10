@@ -4,7 +4,7 @@ Welcome to the GAMUT-DB wiki!
 [[Home|Home]]  
 [[About GAMUT|About]]  
 [[Metrics|Metrics]]  
-[[Join GAMUT]|[Join]]
+[[Join GAMUT|[Join]]
 
 ## Home Content #####
 
