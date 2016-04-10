@@ -2,7 +2,7 @@ Welcome to the GAMUT-DB wiki!
 
 ## Menu Bar
 [[Home|Home]]  
-[About]  
+[[About GAMUT|About]]  
 [Metrics]  
 [Join GAMUT]  
 
